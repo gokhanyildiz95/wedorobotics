@@ -13,18 +13,18 @@
     "dev": "concurrently \"node --watch server/app.js\" \"npm run dev --workspace client\"",
     "build": "npm run build --workspace client",
     "start": "node server/app.js",
-        "smtp:test": "node scripts/test-smtp.cjs",
+    "smtp:test": "node scripts/test-smtp.cjs",
     "check": "npm run build && node scripts/check-build.cjs"
   },
   "dependencies": {
-    "compression": "^1.7.5",
+    "compression": "^1.8.2",
     "dotenv": "^16.4.7",
-    "express": "^4.21.2",
+    "express": "^4.22.3",
     "express-rate-limit": "^7.5.0",
     "helmet": "^8.0.0",
-    "nodemailer": "^6.10.0"
+    "nodemailer": "^10.6.8"
   },
   "devDependencies": {
-    "concurrently": "^9.1.2"
+    "concurrently": "^9.2.5"
   }
 }
