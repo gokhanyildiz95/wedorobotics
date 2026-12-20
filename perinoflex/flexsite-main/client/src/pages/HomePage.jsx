@@ -42,7 +42,9 @@ export default function HomePage() {
             <div className="manufacturer-row">
               <span>{home.manufacturerLabel}</span>
               <i />
-              <img src="/assets/images/geotek-logo.png" alt="GEOTEK Healthcare Products" />
+              <a href="https://geotekmedical.com" target="_blank" rel="noopener noreferrer" aria-label="GEOTEK Healthcare Products web sitesi">
+                <img src="/assets/images/geotek-logo.png" alt="GEOTEK Healthcare Products" />
+              </a>
             </div>
           </ScrollReveal>
 

@@ -415,6 +415,15 @@ textarea:focus-visible {
   height: auto;
 }
 
+.manufacturer-row a {
+  display: inline-flex;
+  transition: opacity 0.2s ease;
+}
+
+.manufacturer-row a:hover {
+  opacity: 0.8;
+}
+
 .hero-product {
   position: relative;
 }
